@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "@huggingface/transformers": "^3.7.5",
+    "@langchain/community": "^0.3.57",
+    "@langchain/core": "^0.3.78",
+    "@langchain/openai": "^0.6.15",
+    "@supabase/supabase-js": "^2.75.0",
+    "dotenv": "^16.4.5",
+    "openai": "^6.3.0",
+    "youtube-transcript": "^1.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.7.1",
+    "langchain": "^0.3.35",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "file": "ts-node"
+  }
+}
